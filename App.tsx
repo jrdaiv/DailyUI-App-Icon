@@ -9,14 +9,6 @@ export default function App() {
     <ImageBackground source={require('./assets/pexels-eberhardgross-1367105.jpg')} className="flex-1" >
       <SafeAreaView className="flex-1">
         <View className="flex-1 p-4 bg-black/30">
-          {/* iPhone-like Home Screen */}
-          <View className="mb-4 flex-row justify-between">
-            <Text className="text-lg text-white">18:00</Text>
-            <View className="flex-row">
-              <Text className="mr-2 text-white">📶</Text>
-              <Text className="text-white">🔋 80%</Text>
-            </View>
-          </View>
           <IconGrid />
           {/* Dock */}
           <View className="absolute bottom-4 left-4 right-4 h-32 flex-row items-center justify-around rounded-2xl bg-white/10">

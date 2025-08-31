@@ -21,7 +21,7 @@ const apps = [
 
 const IconGrid = () => {
   return (
-    <View className='flex-1 flex-row flex-wrap '>
+    <View className='flex-1 flex-row flex-wrap mt-5'>
         {apps.map((app) => (
             <View key={app.id}>
                 <View className={`w-20 h-20 m-2 ml-5 items-center justify-center rounded-xl ${app.color}`}>
